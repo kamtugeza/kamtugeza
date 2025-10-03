@@ -1,4 +1,6 @@
-## Hi there 👋
+### Ahoy  👋
+
+Just an old wizard doing frontend magic and believing all ingenious is simple.
 
 <!--
 **kamtugeza/kamtugeza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
